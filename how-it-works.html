@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How it works | WholesaleLink</title>
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="assets/lucide.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="brand" href="index.html">
+          <img src="assets/mark.svg" alt="" width="38" height="38" />
+          <span>Wholesale<span>Link</span></span>
+        </a>
+        <nav id="navigation" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="suppliers.html">Find suppliers</a>
+          <a href="chat.html">Chat</a>
+          <a href="how-it-works.html" aria-current="page">How it works</a>
+        </nav>
+        <div class="header-actions">
+          <a href="saved.html" id="saved-link" aria-label="Saved suppliers" title="Saved suppliers">
+            <i data-lucide="heart"></i><span>Saved</span><span id="saved-count" hidden></span>
+          </a>
+          <a class="button" id="list-business" href="list-business.html" title="List your business">
+            <i data-lucide="store"></i><span>List your business</span>
+          </a>
+          <button class="icon-button" id="menu-toggle" title="Menu" aria-label="Menu" aria-controls="navigation" aria-expanded="false">
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="how-it-works">
+      <div class="container">
+        <h1>How WholesaleLink works</h1>
+        <div class="steps">
+          <article>
+            <i data-lucide="shopping-bag"></i>
+            <h2>For retailers</h2>
+            <p>Find suppliers by product or city, compare minimum orders and ask about prices and delivery.</p>
+            <a class="text-link" href="suppliers.html">Find suppliers <i data-lucide="arrow-right"></i></a>
+          </article>
+          <article>
+            <i data-lucide="store"></i>
+            <h2>For wholesalers</h2>
+            <p>List your business, the products you supply and your minimum order so retailers can contact you.</p>
+            <a class="text-link" href="list-business.html">List your business <i data-lucide="arrow-right"></i></a>
+          </article>
+          <article>
+            <i data-lucide="sparkles"></i>
+            <h2>AI recommendations <small>Coming soon</small></h2>
+            <p>Personalized supplier suggestions will match retailers with wholesalers based on the products they need.</p>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <span>&copy; 2026 WholesaleLink</span>
+        <a class="text-link" href="index.html">Home <i data-lucide="arrow-up"></i></a>
+      </div>
+    </footer>
+  </body>
+</html>
